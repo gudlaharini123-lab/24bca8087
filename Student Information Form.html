@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<!-- saved from url=(0046)file:///C:/Users/24bce8139/Downloads/form.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Form</title>
+</head>
+<body>
+
+    <h1>Student Registration</h1>
+
+    <!-- 1. Form element -->
+    <form action="file:///C:/Users/24bce8139/Downloads/form.html#" method="post">
+        
+        <!-- Grouping form content with fieldset and legend -->
+        <fieldset>
+            <legend>Student Information Form</legend>
+
+            <!-- 2a. Name (Text Box) -->
+            <p>
+                <label for="name">Full Name:</label><br>
+                <input type="text" id="name" name="student_name" placeholder="Enter your full name" required="">
+            </p>
+
+            <!-- 2b. Email (Email Input) -->
+            <p>
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email" name="student_email" placeholder="example@domain.com" required="">
+            </p>
+
+            <!-- 2c. Age (Number Input) -->
+            <p>
+                <label for="age">Age:</label><br>
+                <input type="number" id="age" name="student_age" min="5" max="100" placeholder="Enter your age" required="">
+            </p>
+
+            <!-- 2d. Gender (Radio Buttons) -->
+            <p>
+                Gender:<br>
+                <input type="radio" id="male" name="gender" value="male" required="">
+                <label for="male">Male</label><br>
+                
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label><br>
+                
+                <input type="radio" id="other" name="gender" value="other">
+                <label for="other">Other</label>
+            </p>
+
+            <!-- 2e. Favourite Subject (Dropdown with 3 options) -->
+            <p>
+                <label for="subject">Favourite Subject:</label><br>
+                <select id="subject" name="favourite_subject" required="">
+                    <option value="">-- Select a Subject --</option>
+                    <option value="web_dev">Web Development</option>
+                    <option value="data_structures">Data Structures</option>
+                    <option value="ai">Artificial Intelligence</option>
+                </select>
+            </p>
+
+            <!-- 3. Submit and Reset Buttons -->
+            <p>
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </p>
+
+        </fieldset>
+
+    </form>
+
+
+
+</body></html>
